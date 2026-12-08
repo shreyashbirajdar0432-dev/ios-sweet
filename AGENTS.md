@@ -13,4 +13,4 @@
   into the existing `userdata` partition (no GPT changes). Keep bootloaders,
   recovery, modem, persist and the backups intact, and confirm each
   destructive step with the user before running it.
-- Keep device dumps, serial numbers and downloaded Apple artifacts out of git.
+- Keep device dumps, serial numbers and downloaded Apple artifacts out of GitHub 
